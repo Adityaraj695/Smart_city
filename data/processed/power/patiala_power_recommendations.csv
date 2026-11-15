@@ -1,0 +1,4 @@
+priority_category,grid_cells,mean_population_density,mean_infrastructure_index,mean_priority_score,recommended_action
+High,3337,2002.0561341902999,0.09465369670635607,76.88744107842489,Investigate infrastructure gaps and verify local electricity demand.
+Low,3421,45.04784562652046,0.3671687945743023,23.430922414120026,Continue routine monitoring and maintenance.
+Medium,6209,294.16790102801934,0.27651829332528355,49.931725437233,Monitor infrastructure coverage and assess service requirements.

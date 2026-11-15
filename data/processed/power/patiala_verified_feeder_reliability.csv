@@ -1,0 +1,61 @@
+feeder_name,feeding_substation,feeder_category,area_type,interruption_count,feeder_interruption_minutes,average_interruption_minutes,frequency_rank,duration_rank
+Jail Road,220 KV Ablowal,Category 1,Urban,1.0,35.0,35.0,36.0,40.0
+Partap Nagar,Shakti Vihar,Category 1,Urban,5.0,238.0,47.6,11.0,10.0
+Sant Nagar,Shakti Vihar,Category 1,Urban,2.0,78.0,39.0,28.0,31.0
+Bachittar Nagar,Shakti Vihar,Category 1,Urban,1.0,5.0,5.0,36.0,43.0
+Model Town 220kv,Shakti Vihar,Category 1,Urban,3.0,159.0,53.0,22.0,15.0
+Badungar,Shakti Vihar,Category 1,Urban,2.0,122.0,61.0,28.0,21.0
+PC-I,Shakti Vihar,Category 1,Urban,0.0,0.0,,45.0,45.0
+Shakti Vihar,Shakti Vihar,Category 1,Urban,2.0,53.0,26.5,28.0,35.0
+Majhithia Enclave,Shakti Vihar,Category 1,Urban,0.0,0.0,,45.0,45.0
+District Admn. Complex,220 KV Ablowal,Category 1,Urban,1.0,51.0,51.0,36.0,36.0
+SLDC Building,220 KV Ablowal,Category 1,Urban,0.0,0.0,,45.0,45.0
+BHARAT NAGAR,Shakti Vihar,Category 1,Urban,4.0,90.0,22.5,16.0,30.0
+Raja enclave,Shakti Vihar,Category 1,Urban,5.0,120.0,24.0,11.0,22.0
+Prem Nagar Feeder,66 KV Thapar University,Category 1,Urban,2.0,58.0,29.0,28.0,33.0
+Ablowal Feeder,66 KV Thapar University,Category 1,Urban,4.0,239.0,59.75,16.0,9.0
+OPH,66 KV Thapar University,Category 1,Urban,3.0,186.0,62.0,22.0,13.0
+Sarabha Nagar feeder,220 KV Ablowal,Category 1,Urban,6.0,155.0,25.833333333333332,8.0,16.0
+Thapar Grid S/S transformer,66 KV Thapar University,Substation Transformer,Others,0.0,0.0,,45.0,45.0
+PC-1 CABLE,Shakti Vihar,Category 1,Urban,0.0,0.0,,45.0,45.0
+Shakti Vihar Station Transform,Shakti Vihar,Substation Transformer,Others,0.0,0.0,,45.0,45.0
+66 KV Thapar University,66 KV Thapar University,Category 1,Urban,0.0,0.0,,45.0,45.0
+11 KV Yadvindra Enclave,66 KV Thapar University,Category 1,Urban,2.0,107.0,53.5,28.0,24.0
+TU1,66 KV Thapar University,Category 1,Urban,0.0,0.0,,45.0,45.0
+Puda enclave,66KV Patiala,Category 1,Urban,5.0,2173.0,434.6,11.0,1.0
+11 kV Lehal Mandal,66 KV Thapar University,Category 1,Urban,1.0,50.0,50.0,36.0,37.0
+11 KV BABU SINGH colony,66 KV Thapar University,Category 1,Urban,1.0,50.0,50.0,36.0,37.0
+11 kV DHAMO MAJRA,Shakti Vihar,Category 1,Urban,1.0,4.0,4.0,36.0,44.0
+11 KV PUNJABI BAGH,Shakti Vihar,Category 1,Urban,4.0,154.0,38.5,16.0,17.0
+Anardana,66KV Patiala,Category 1,Urban,8.0,247.0,30.875,5.0,8.0
+Jain Ice,NIS Patiala,Category 1,Urban,1.0,135.0,135.0,36.0,19.0
+Bahera Road,NIS Patiala,Category 1,Urban,1.0,17.0,17.0,36.0,42.0
+City Feeder,66KV Patiala,Category 1,Urban,0.0,0.0,,45.0,45.0
+Ram Ashram,NIS Patiala,Category 1,Urban,6.0,134.0,22.333333333333332,8.0,20.0
+Mohindra College,NIS Patiala,Category 1,Urban,8.0,625.0,78.125,5.0,2.0
+Officer Colony,NIS Patiala,Category 1,Urban,1.0,96.0,96.0,36.0,28.0
+SULAR,NIS Patiala,Category 1,Urban,4.0,98.0,24.5,16.0,27.0
+Palace Feeder,NIS Patiala,Category 1,Urban,3.0,93.0,31.0,22.0,29.0
+NIS Complex,NIS Patiala,Category 1,Urban,2.0,102.0,51.0,28.0,26.0
+Old MES,Shakti Vihar,Category 1,Urban,6.0,291.0,48.5,8.0,6.0
+66 KV MES INDEPENDENT,220 KV Ablowal,Category 4,Industrial,0.0,0.0,,45.0,45.0
+jiwan complex,NIS Patiala,Category 1,Urban,4.0,111.0,27.75,16.0,23.0
+Ghalaudi Gate,NIS Patiala,Category 1,Urban,9.0,423.0,47.0,2.0,4.0
+11 KV Air force,Shakti Vihar,Category 1,Urban,0.0,0.0,,45.0,45.0
+New Moti Bagh,NIS Patiala,Category 1,Urban,4.0,207.0,51.75,16.0,11.0
+Tej Bagh Colony,66 KV Sanouri Adda,Category 1,Urban,9.0,270.0,30.0,2.0,7.0
+Quila Chowk,66 KV Sanouri Adda,Category 1,Urban,5.0,42.0,8.4,11.0,39.0
+Mai Ji Di Saran,66 KV Sanouri Adda,Category 1,Urban,3.0,78.0,26.0,22.0,31.0
+Shahi Samadhan,66 KV Sanouri Adda,Category 1,Urban,12.0,547.0,45.583333333333336,1.0,3.0
+Samania Gate,66 KV Sanouri Adda,Category 1,Urban,3.0,190.0,63.333333333333336,22.0,12.0
+New Lal Bagh,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,3.0,104.0,34.666666666666664,22.0,25.0
+Jagdish Ashram,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,2.0,28.0,14.0,28.0,41.0
+Dental College,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,5.0,138.0,27.6,11.0,18.0
+11kV Grid transformer Rajindra,"66 KV Rajindra Hospital, Patiala",Substation Transformer,Others,0.0,0.0,,45.0,45.0
+66 KV RAJINDRA HOSPITAL,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,0.0,0.0,,45.0,45.0
+Substation T/F Sanouri Adda,66 KV Sanouri Adda,Substation Transformer,Others,0.0,0.0,,45.0,45.0
+DARSHANI GATE,66 KV Sanouri Adda,Category 1,Urban,8.0,186.0,23.25,5.0,13.0
+Rajindra Hospital Backup,Shakti Vihar,Category 1,Urban,0.0,0.0,,45.0,45.0
+11KV Sanauri Adda,66 KV Sanouri Adda,Category 1,Urban,2.0,56.0,28.0,28.0,34.0
+11KV Chandni Chownk,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,0.0,0.0,,45.0,45.0
+Polo Ground,NIS Patiala,Category 1,Urban,9.0,373.0,41.44444444444444,2.0,5.0

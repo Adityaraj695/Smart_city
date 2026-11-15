@@ -1,0 +1,8 @@
+division,feeder_records,unique_feeders,total_interruptions,total_duration_min,duration_hours,interruptions_per_feeder,duration_per_feeder_hours,frequency_score,duration_score,reliability_risk_score,priority_level,recommended_action
+rajpura,144,142,1790.0,207514.0,3458.5666666666666,12.605633802816902,24.356103286384975,100.0,85.71428571428571,92.85714285714286,High,"Prioritise feeder inspections, investigate recurring interruptions and assess equipment condition."
+samana,179,178,1941.0,322567.0,5376.116666666667,10.904494382022472,30.202902621722846,71.42857142857143,100.0,85.71428571428572,High,"Prioritise feeder inspections, investigate recurring interruptions and assess equipment condition."
+patiala_s_u,170,166,1951.0,220596.0,3676.6,11.75301204819277,22.148192771084336,85.71428571428571,57.14285714285714,71.42857142857142,High,"Prioritise feeder inspections, investigate recurring interruptions and assess equipment condition."
+patiala_east,197,197,2052.0,286795.0,4779.916666666667,10.416243654822335,24.263536379018614,57.14285714285714,71.42857142857143,64.28571428571428,Medium,Monitor feeder interruption patterns and schedule preventive maintenance.
+nabha,205,204,2017.0,234582.0,3909.7,9.887254901960784,19.16519607843137,42.857142857142854,42.857142857142854,42.857142857142854,Medium,Monitor feeder interruption patterns and schedule preventive maintenance.
+patiala_west,56,55,315.0,15528.0,258.8,5.7272727272727275,4.705454545454546,28.57142857142857,28.57142857142857,28.57142857142857,Low,Continue routine reliability monitoring and maintenance.
+model_town,60,60,173.0,8718.0,145.3,2.8833333333333333,2.421666666666667,14.285714285714285,14.285714285714285,14.285714285714285,Low,Continue routine reliability monitoring and maintenance.

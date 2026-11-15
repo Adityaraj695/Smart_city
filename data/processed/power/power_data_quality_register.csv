@@ -1,0 +1,6 @@
+dataset,status,limitation
+OSM power infrastructure,Processed,OSM coverage may be incomplete; not an official PSPCL inventory.
+Population raster,Pixel assignment validated,Confirm population raster units before interpreting population totals.
+Model Town feeder load fields,Flagged,60 zero records and one missing record; do not interpret these as actual zero loads.
+PSPCL reporting periods,Verification pending,Confirm a common reporting month across all seven divisions.
+Geographic priority score,Internally validated,"Exploratory relative score, not a measured electricity shortage."

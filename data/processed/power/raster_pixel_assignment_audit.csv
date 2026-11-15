@@ -1,0 +1,7 @@
+metric,value
+valid_raster_pixels,237357
+pixel_centres_inside_district,237357
+assigned_pixels,237357
+unassigned_pixels,0
+duplicate_pixel_assignments,0
+unique_assigned_pixels,237357

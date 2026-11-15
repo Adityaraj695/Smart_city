@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+data/raw/power/india_population_2024_100m.tif
+data/raw/power/geofabrik_northern-zone-latest.osm.pbf

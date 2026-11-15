@@ -1,0 +1,3523 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+  <head>
+    <link rel="shortcut icon" href="templates/themes/wxp/favicon.ico">
+    <title>Technical/ Commercial Returns of Director Distribution :: Abstract Report</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/skins/winxp.blue/css/general.css">
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/skins/winxp.blue/css/main/custom.css">
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/skins/winxp.blue/css/main/layout.css">
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/skins/winxp.blue/css/popup.css" MEDIA="screen">
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/skins/winxp.blue/css/popup-print.css" MEDIA="print">
+    <link rel="stylesheet" type="text/css" href="templates/themes/wxp/autoform.css" MEDIA="screen">
+    <script type="text/javascript" src="js/jquery-1.7.2.min.js"></script>
+		<link rel="stylesheet" href="js/colorbox/colorbox.css" />
+		<script src="js/colorbox/jquery.colorbox-min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="js/jquery-ui-css-1.8.5/jquery-ui-1.8.5.custom.css">
+    <script type="text/javascript" src="js/jquery-ui-1.8.5.custom.min.js"></script>
+<!--    <script src="js/jquery.handsontable.0.7.5.js"></script> -->
+    <script src="js/handsontable-0.20.1.full.min.js"></script> 
+<!--
+    <link rel="stylesheet" media="screen" href="js/jquery.handsontable.0.7.5.css">
+    <link rel="stylesheet" media="PRINT" href="js/jquery.handsontable.0.7.5.css">
+-->
+    <link rel="stylesheet" media="screen" href="js/handsontable-0.20.1.full.min.css">
+    <link rel="stylesheet" media="PRINT" href="js/handsontable-0.20.1.full.min.css">
+
+    <link rel="stylesheet" type="text/css" href="js/jquery-ui-timepicker-addon.min.css">
+    <script type="text/javascript" src="js/jquery-ui-timepicker-addon.min.js"></script>
+    <script language="javascript" type="text/javascript" src="js/jquery.flot.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="js/sweetalert2/sweetalert2.min.css">
+    <script type="text/javascript" src="js/sweetalert2/sweetalert2.min.js"></script>
+
+    <script type="text/javascript" src="js/jquery.handsontable.datetimeeditor.js"></script>
+
+	<!--[if lte IE 8]><script language="javascript" type="text/javascript" src="js/excanvas.min.js"></script><![endif]-->
+    <!--<script type="text/javascript" src="js/lightbox/jquery.lightbox-0.5.js"></script>
+    <link rel="stylesheet" type="text/css" href="js/lightbox/jquery.lightbox-0.5.css" media="screen" />-->
+    <script type="text/javascript" src="js/tabber.js"></script>
+    <link rel="stylesheet" href="js/tabber.css" TYPE="text/css" MEDIA="screen">
+    <link rel="stylesheet" href="js/tabber-print.css" TYPE="text/css" MEDIA="print">
+
+    <script language="javascript" type="text/javascript" src="js/chosen/chosen.jquery.min.js"></script>
+    <link rel="stylesheet" href="js/chosen/chosen.min.css" TYPE="text/css" MEDIA="screen">
+
+    <style>
+      .error-message-hard {
+        color: red !important;
+        animation: blinker 1s step-end infinite;
+        font-size: larger;
+      }
+      .error-message-soft {
+        color: red !important;
+        animation: blinker 1.5s linear infinite;
+        font-size: larger;
+      }
+      @keyframes blinker {
+        50% {
+          opacity: 0;
+        }
+      }
+
+      #loading {
+        position: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        opacity: 0.7;
+        background-color: #fff;
+        z-index: 99;
+      }
+
+      #loading-image {
+        z-index: 100;
+      }
+     </style>
+
+  </head>
+<body>
+
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<tr><td>
+  <a HREF="#"></a>
+  <div class="pathbar">&nbsp;</div>
+  <div class="screenTitle">
+    <table width="100%" cellspacing="0">
+    <tr>
+        <td><img src="templates/themes/wxp/skins/winxp.blue/icons/on.gif" width="32" height="32"> <span class="name">Reliability Indices for DS DIVN. SAMANA</span></td>
+        <td class="uplevel"><a class="noprint" href="exportcsv.php"><img src='templates/themes/wxp/skins/winxp.blue/icons/ms-excel.png' alt="Export to Spreadsheet" title="Export to Spreadsheet" class="noprint" /></a>&nbsp;<input type="image" src='templates/themes/wxp/skins/winxp.blue/icons/printer.png' alt="Print This Page" title="Print This Page" onClick="window.print()" class="noprint"/></td>
+
+    </tr>
+    </table>
+  </div> 
+
+  <div class="listArea">
+    <fieldset>
+    <legend></legend>
+    	<div class='noprint'>
+     <div class="toolsArea">
+        <fieldset>
+            <legend>Filter</legend>
+              <table align='left' border='0'>
+              <tr><th>For Month</th>
+                  <td><form name='todatesel' id='todatesel' method='GET' action='?'>
+                  <input type='hidden' name='tr' value='1' />
+                  <input type='hidden' name='zoneid' id='zoneid' value='1' />
+                  <input type='hidden' name='circleid' id='circleid' value='1' />
+                  <input type='hidden' name='divisionid' id='divisionid' value='66' />
+                  <input type='hidden' name='subdivisionid' id='subdivisionid' value='' />
+                  <input type='hidden' name='to' value='ReportReliabilityIndexes' />
+                  <input type='text' name='tomonth' id='tomonth'  size='40' maxlength="30" value='2026-10'   readonly  onchange='return document.forms.todatesel.submit();'/>
+        
+                  <script>
+                    $(document).ready(function(){$('#tomonth').datepicker({changeMonth: true, changeYear: true,minDate: '-10Y',maxDate: '0D',dateFormat: 'yy-mm'})});
+                  </script>
+        
+                <input type="hidden" name="__ncforminfo" value="jRDCJ2onDhWrwMW6OcnbeDf6TTjFpxM-zSM-PGu9Q3mGVWxkdqDFcHLXBlP3945zAIydD-VkljTNn26VjZbMgBoc9HShAtr-gf52Ix9VlhcKz5q_gT7-7Zn3SfGJgyMpoJJDicGjy0-vVulEqBgPy6uf1NA1D04z0jfW9fc03KY="/></form>
+              </td></tr>
+
+                          <tr>
+                <th>Zone</th>
+                <td class="main">
+                <form name='zonesel' id='zonesel' method='GET' action='?'>
+                  <SELECT name="zoneid" tabindex="2" id="zoneid"  onchange='return document.forms.zonesel.submit();'>
+                      <option value='0'>All</option>
+                      <option value="4">Border</option>
+<option value="5">Central</option>
+<option value="28">East</option>
+<option value="3">North</option>
+<option value="1" selected="selected">South</option>
+<option value="2">West</option>
+
+                  </SELECT>
+                  <input type='hidden' name='tr' value='1' />
+                  <input type='hidden' name='tomonth' id='tomonth' value='2026-10' />
+                  <input type='hidden' name='to' value='ReportReliabilityIndexes' />
+                <input type="hidden" name="__ncforminfo" value="jRDCJ2onDhWrwMW6OcnbeDf6TTjFpxM-zSM-PGu9Q3l2dK7N1AM7R1GL6TXIpeJAHy0cwALF1UFT_-PZDs6Wxi-GOYzvC1SX2iU6RBp3m5P59dpVMBKgNf4Ojj99hqEnL6B87soddEguZ2c5n79sSfrpm5Ep_Lkayjxzx_msTG4BzmVyLFu96YD5dpF8R0xP2fxpqiLhuFk="/></form>
+                </td>
+              </tr>
+                                      <tr>
+                <th>Circle</th>
+                <td class="main">
+                <form name='circlesel' id='circlesel' method='GET' action='?'>
+                  <SELECT name="circleid" tabindex="3" id="circleid"  onchange='return document.forms.circlesel.submit();'>
+                      <option value='0'>All</option>
+                      <option value="33">BARNALA</option>
+<option value="1" selected="selected">PATIALA</option>
+<option value="2">SANGRUR</option>
+
+                  </SELECT>
+                    <input type='hidden' name='tr' value='1' />
+                    <input type='hidden' name='tomonth' id='tomonth' value='2026-10' />
+                    <input type='hidden' name='zoneid' id='zoneid' value='1' />
+                    <input type='hidden' name='to' value='ReportReliabilityIndexes' />
+                <input type="hidden" name="__ncforminfo" value="jRDCJ2onDhWrwMW6OcnbeDf6TTjFpxM-zSM-PGu9Q3km5vvmfvmE5huuSb1VsSAVzzD6bG81fb9PS3IP4UPDQx9in7CP6yBhpYmG4pBtw-rZ4RreIUjSN7U-PWzsDO9AyVqpcOukaUvehQaimACX0-2aF98rh8t64uGYL8o63TLv716xLJxkiw=="/></form>
+              </td>
+            </tr>
+                                    <tr>
+              <th>Division</th>
+              <td class="main">
+                <form name='divisionsel' id='divisionsel' method='GET' action='?'>
+                  <SELECT name="divisionid" tabindex="3" id="divisionid"  onchange='return document.forms.divisionsel.submit();'>
+                      <option value='0'>All</option>
+                      <option value="140">DS Divn. Model Town, Patiala</option>
+<option value="64">DS DIVN. NABHA</option>
+<option value="65">DS DIVN. RAJPURA</option>
+<option value="66" selected="selected">DS DIVN. SAMANA</option>
+<option value="62">DS EAST DIVN PATIALA</option>
+<option value="63">DS S/U DIVN PATIALA</option>
+<option value="61">DS WEST DIVN PATIALA</option>
+
+                  </SELECT>
+                    <input type='hidden' name='tr' value='1' />
+                    <input type='hidden' name='tomonth' id='tomonth' value='2026-10' />
+                    <input type='hidden' name='zoneid' id='zoneid' value='1' />
+                    <input type='hidden' name='circleid' id='circleid' value='1' />
+                    <input type='hidden' name='to' value='ReportReliabilityIndexes' />
+                </form>
+              </td>
+            </tr>
+                                    <tr>
+              <th>Sub Division</th>
+              <td class="main">
+                <form name='subdivisionsel' id='subdivisionsel' method='GET' action='?'>
+                  <SELECT name="subdivisionid" tabindex="3" id="subdivisionid"  onchange='return document.forms.subdivisionsel.submit();'>
+                      <option value='0'>All</option>
+                      <option value="311">DS CITY S/D SAMANA</option>
+<option value="314">DS S/D BADSHAHPUR</option>
+<option value="505">DS S/D Comm Samana</option>
+<option value="313">DS S/D GAJJUMAJRA</option>
+<option value="312">DS S/U S/D SAMANA</option>
+
+                  </SELECT>
+                    <input type='hidden' name='tr' value='1' />
+                    <input type='hidden' name='tomonth' id='tomonth' value='2026-10' />
+                    <input type='hidden' name='zoneid' id='zoneid' value='1' />
+                    <input type='hidden' name='circleid' id='circleid' value='1' />
+                    <input type='hidden' name='divisionid' id='divisionid' value='66' />
+                    <input type='hidden' name='to' value='ReportReliabilityIndexes' />
+                <input type="hidden" name="__ncforminfo" value="jRDCJ2onDhWrwMW6OcnbeDf6TTjFpxM-zSM-PGu9Q3lldi0EevLi27a_d4NZ9WSAcDjyEfre3hOxsmVxkcO8leuUPKYAKj2zvnoIr7YyXDT4HNp-oeTU-0a5X3HL23Btc4MmUa4o4-dEvymmN3jo7LyY03ggrovNznGVItFbZM20MfXntMMRLKc6OA1yCWURi5yiedEgtJM-Tu9pYf9ouYQ9ZaIo0pz8"/></form>
+              </td>
+            </tr>
+                      </table>
+        
+        </fieldset>
+	  </div>
+			</div>
+	<div id="cat_expandable">
+		<div class="tabber">
+          <div class="tabbertab" id='1'>
+       <h2>RL-1 Feederwise Affected Consumers for 2026-10-01</h2>
+        <div>
+        <table  cellspacing=0 class='aodb_table_list'  width=100% border=0>
+     <tr><th><center><small>Page 1/1</small><br>&nbsp;</center></th></tr><tr><td><TABLE BORDER='1' WIDTH='100%' class='aodb_table'><thead>
+<tr>
+
+<TH class='aodb_table_th'>Sr No</TH><TH class='aodb_table_th'>Zone</TH><TH class='aodb_table_th'>Circle</TH><TH class='aodb_table_th'>Division</TH><TH class='aodb_table_th'>S/D</TH><TH class='aodb_table_th'>Name of Feeder</TH><TH class='aodb_table_th'>Feeding S/S</TH><TH class='aodb_table_th'>Feeder Category</TH><TH class='aodb_table_th'>Urban/Rural/AP</TH><TH class='aodb_table_th'>Supply Hours</TH><TH class='aodb_table_th'>Total No. of Interruptions &gt;3 min on the Feeders for the month (Incl interruption,powercut, breakdown,storm outages, 66kv or above outages)</TH><TH class='aodb_table_th'>Actual Duration of Interruptions (in Mins)  affecting supply to consumer for the month
+      (Incl interruption,powercut, breakdown,storm outages, 66kv or above outages)</TH><TH class='aodb_table_th'>Total Duration of Interruptions (in Mins)  on the feeders for the month
+      (Incl interruption,powercut, breakdown,storm outages, 66kv or above outages)</TH><TH class='aodb_table_th'>Total No. of Consumers on the Feeders (Nt)</TH><TH class='aodb_table_th'>Total Connected Load(kW) on the Feeders</TH><TH class='aodb_table_th'>Total affected load(kW) of the feeder During the month(Li)</TH>
+</tr></thead><tbody>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>1</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>CITY SAMANA</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>734.47</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>572</TD>
+ <TD class='aodb_table_td' align='right'>572</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>2</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>MANDI ROAD</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>730.00</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>840</TD>
+ <TD class='aodb_table_td' align='right'>840</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>3</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>ANAJ MANDI</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>721.35</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1359</TD>
+ <TD class='aodb_table_td' align='right'>1359</TD>
+ <TD class='aodb_table_td' align='right'>1084</TD>
+ <TD class='aodb_table_td' align='right'>24428.00</TD>
+ <TD class='aodb_table_td'>24428.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>4</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BHAWNIGARH ROAD-1</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>739.92</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>245</TD>
+ <TD class='aodb_table_td' align='right'>245</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>5</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>JAGDAMBAY PATIALA COTSPIN</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>729.62</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>863</TD>
+ <TD class='aodb_table_td' align='right'>863</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>6</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>WARICHAN ROAD</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>726.85</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>1029</TD>
+ <TD class='aodb_table_td' align='right'>1029</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>7</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GC/ SPINYEX</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>736.18</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>469</TD>
+ <TD class='aodb_table_td' align='right'>469</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>8</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>HARMAN</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>721.18</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>1369</TD>
+ <TD class='aodb_table_td' align='right'>1369</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>9</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KULARAN</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>220.25</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>370</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>10</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GAJEWAS1 (F.P)</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>738.25</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>345</TD>
+ <TD class='aodb_table_td' align='right'>345</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>11</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>TALWANDI</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>225.35</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>495</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>12</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>CHANNA</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>221.15</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>120</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>13</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KADRABAD</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>233.25</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>40</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>14</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GAJEWAS2(UPS)</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>732.08</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>715</TD>
+ <TD class='aodb_table_td' align='right'>715</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>15</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>ALAMPUR</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>227.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>621</TD>
+ <TD class='aodb_table_td' align='right'>6978.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>16</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>NAMADAN</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>221.30</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>17</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GAJIPUR</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>222.25</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>18</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BHAMANA-2</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>171.35</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1745</TD>
+ <TD class='aodb_table_td' align='right'>1745</TD>
+ <TD class='aodb_table_td' align='right'>214</TD>
+ <TD class='aodb_table_td' align='right'>2010.00</TD>
+ <TD class='aodb_table_td'>2010.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>19</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SAMANA ROAD</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>735.50</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>510</TD>
+ <TD class='aodb_table_td' align='right'>510</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>20</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>RAJLA ROAD</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>731.98</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>721</TD>
+ <TD class='aodb_table_td' align='right'>721</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>21</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>PATIALA ROAD</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>736.35</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>459</TD>
+ <TD class='aodb_table_td' align='right'>459</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>22</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>MAHADEV FEEDER</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>738.33</TD>
+ <TD class='aodb_table_td' align='right'>3</TD>
+ <TD class='aodb_table_td' align='right'>340</TD>
+ <TD class='aodb_table_td' align='right'>340</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>23</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>CITY BAMNA</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>733.58</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>625</TD>
+ <TD class='aodb_table_td' align='right'>625</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>24</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BAMNA RURAL</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>227.15</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>960</TD>
+ <TD class='aodb_table_td' align='right'>1380</TD>
+ <TD class='aodb_table_td' align='right'>219</TD>
+ <TD class='aodb_table_td' align='right'>1805.00</TD>
+ <TD class='aodb_table_td'>1805.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>25</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11KV JYOTI</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>741.92</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>125</TD>
+ <TD class='aodb_table_td' align='right'>125</TD>
+ <TD class='aodb_table_td' align='right'>26</TD>
+ <TD class='aodb_table_td' align='right'>10981.00</TD>
+ <TD class='aodb_table_td'>10981.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>26</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Hot Line (Samana)</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>741.83</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>130</TD>
+ <TD class='aodb_table_td' align='right'>130</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>27</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Premier Cotspin</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>743.50</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>30</TD>
+ <TD class='aodb_table_td' align='right'>30</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>28</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Kothianwala</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>217.00</TD>
+ <TD class='aodb_table_td' align='right'>4</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>780</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>29</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Gupta thread</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>30</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Bhamna Samana Road</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>727.72</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>977</TD>
+ <TD class='aodb_table_td' align='right'>977</TD>
+ <TD class='aodb_table_td' align='right'>17386</TD>
+ <TD class='aodb_table_td' align='right'>89936.00</TD>
+ <TD class='aodb_table_td'>89936.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>31</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV kutbanpur</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>278.25</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1265</TD>
+ <TD class='aodb_table_td' align='right'>1340</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>32</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV Kahangarh</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>279.35</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1250</TD>
+ <TD class='aodb_table_td' align='right'>1250</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>33</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>kahangarh 2</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>224.00</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1315</TD>
+ <TD class='aodb_table_td' align='right'>1595</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>34</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>G.T.B</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>743.67</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>35</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS 3-WIRE KUTBANPUR</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>734.92</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>545</TD>
+ <TD class='aodb_table_td' align='right'>545</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>36</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DANIPUR-2</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>279.35</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1290</TD>
+ <TD class='aodb_table_td' align='right'>1290</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>37</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GAJIPUR-2</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>274.40</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1510</TD>
+ <TD class='aodb_table_td' align='right'>1510</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>38</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BHAWANIGARH ROAD-2</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>732.30</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>702</TD>
+ <TD class='aodb_table_td' align='right'>702</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>39</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>TALWANDI NEW</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>221.55</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>70</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>40</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>CHHANA NEW</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>231.15</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>85</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>41</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BAMNA NEW</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>221.50</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>960</TD>
+ <TD class='aodb_table_td' align='right'>1820</TD>
+ <TD class='aodb_table_td' align='right'>101</TD>
+ <TD class='aodb_table_td' align='right'>859.00</TD>
+ <TD class='aodb_table_td'>859.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>42</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SABJI MANDI</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>729.30</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>882</TD>
+ <TD class='aodb_table_td' align='right'>882</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>43</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>TEHSIL ROAD</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>735.28</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>523</TD>
+ <TD class='aodb_table_td' align='right'>523</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>44</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SUB STATION</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>45</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>avantika cottspin</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>735.57</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>506</TD>
+ <TD class='aodb_table_td' align='right'>506</TD>
+ <TD class='aodb_table_td' align='right'>657</TD>
+ <TD class='aodb_table_td' align='right'>22792.00</TD>
+ <TD class='aodb_table_td'>22792.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>46</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Bhore wala</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>231.45</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>47</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Sarbat</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>48</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Guru ramdas nagar</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>727.05</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>1017</TD>
+ <TD class='aodb_table_td' align='right'>1017</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>49</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>White gold</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>737.83</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>370</TD>
+ <TD class='aodb_table_td' align='right'>370</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>50</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Sidhivinayak</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>730.28</TD>
+ <TD class='aodb_table_td' align='right'>3</TD>
+ <TD class='aodb_table_td' align='right'>823</TD>
+ <TD class='aodb_table_td' align='right'>823</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>51</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>New Gajraj-2</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>743.67</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>52</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Patiala Gold</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>736.92</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>425</TD>
+ <TD class='aodb_table_td' align='right'>425</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>53</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BAMNA-A</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>168.05</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>2105</TD>
+ <TD class='aodb_table_td' align='right'>2105</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>54</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV Gazipur UPS</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>738.58</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>325</TD>
+ <TD class='aodb_table_td' align='right'>325</TD>
+ <TD class='aodb_table_td' align='right'>16959</TD>
+ <TD class='aodb_table_td' align='right'>32653.00</TD>
+ <TD class='aodb_table_td'>32653.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>55</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Park Avenue</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>730.93</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>784</TD>
+ <TD class='aodb_table_td' align='right'>784</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>56</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Majri Road</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>739.00</TD>
+ <TD class='aodb_table_td' align='right'>4</TD>
+ <TD class='aodb_table_td' align='right'>300</TD>
+ <TD class='aodb_table_td' align='right'>300</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>57</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11kV Saran Patti</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>730.58</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>805</TD>
+ <TD class='aodb_table_td' align='right'>805</TD>
+ <TD class='aodb_table_td' align='right'>415</TD>
+ <TD class='aodb_table_td' align='right'>6284.00</TD>
+ <TD class='aodb_table_td'>6284.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>58</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Gajraj</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>59</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GC industry</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>743.37</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>38</TD>
+ <TD class='aodb_table_td' align='right'>38</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>60</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS CITY S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV feeder Dardi colony</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>732.93</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>664</TD>
+ <TD class='aodb_table_td' align='right'>664</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>61</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>UPS BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>731.17</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>770</TD>
+ <TD class='aodb_table_td' align='right'>770</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>62</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>ARNETU</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>244.15</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>1440</TD>
+ <TD class='aodb_table_td' align='right'>1440</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>63</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>SADHARANPUR</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>226.20</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>3995</TD>
+ <TD class='aodb_table_td' align='right'>3995</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>64</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>HARCHANDPURA</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>236.10</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>950</TD>
+ <TD class='aodb_table_td' align='right'>950</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>65</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>JORA MAJRA</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>215.30</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>5250</TD>
+ <TD class='aodb_table_td' align='right'>5250</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>66</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>BELU MAJRA</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>221.30</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>6615</TD>
+ <TD class='aodb_table_td' align='right'>6615</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>67</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Marori Kakrala</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>239.05</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>2440</TD>
+ <TD class='aodb_table_td' align='right'>2440</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>68</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Gurdiyal Pura</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>243.35</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>3155</TD>
+ <TD class='aodb_table_td' align='right'>3155</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>69</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>City Badshahpur</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>721.83</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1330</TD>
+ <TD class='aodb_table_td' align='right'>1330</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>70</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Buta singhwala</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>229.00</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>1670</TD>
+ <TD class='aodb_table_td' align='right'>1670</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>71</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Parhta</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>224.30</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>4335</TD>
+ <TD class='aodb_table_td' align='right'>4335</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>72</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Lutki Majara</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>345.56</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>2541</TD>
+ <TD class='aodb_table_td' align='right'>2541</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>73</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Marori Jauramajra</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>331.16</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1528</TD>
+ <TD class='aodb_table_td' align='right'>1528</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>74</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>CITY JORAMAJRA</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>739.67</TD>
+ <TD class='aodb_table_td' align='right'>4</TD>
+ <TD class='aodb_table_td' align='right'>260</TD>
+ <TD class='aodb_table_td' align='right'>260</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>75</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>jalapur</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>233.45</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>1120</TD>
+ <TD class='aodb_table_td' align='right'>1120</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>76</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>AP Nagri 2</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>232.05</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>3080</TD>
+ <TD class='aodb_table_td' align='right'>3080</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>77</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>substation jora majra</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>78</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>grid substation badshahpur</TD>
+ <TD class='aodb_table_td'>Badshahpur</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>79</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>UPS marrori</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>707.92</TD>
+ <TD class='aodb_table_td' align='right'>18</TD>
+ <TD class='aodb_table_td' align='right'>2165</TD>
+ <TD class='aodb_table_td' align='right'>2165</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>80</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Mardaheri</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>324.53</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>2522</TD>
+ <TD class='aodb_table_td' align='right'>2522</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>81</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>Arai majra</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>326.56</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>2930</TD>
+ <TD class='aodb_table_td' align='right'>2930</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>82</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>UPS chupki</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>717.28</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>1603</TD>
+ <TD class='aodb_table_td' align='right'>1603</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>83</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>11 KV NANHERA</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>332.06</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>1692</TD>
+ <TD class='aodb_table_td' align='right'>1692</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>84</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>SADARPUR FEEDER</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>247.25</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>5294</TD>
+ <TD class='aodb_table_td' align='right'>5294</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>85</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>MALLAN</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>285.25</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>854</TD>
+ <TD class='aodb_table_td' align='right'>854</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>86</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>KOOKA OLD</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>284.40</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1007</TD>
+ <TD class='aodb_table_td' align='right'>1007</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>87</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>UPS GAJJU MAJRA</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>713.75</TD>
+ <TD class='aodb_table_td' align='right'>24</TD>
+ <TD class='aodb_table_td' align='right'>1815</TD>
+ <TD class='aodb_table_td' align='right'>1815</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>88</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>BHEDPURA</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>282.30</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1360</TD>
+ <TD class='aodb_table_td' align='right'>1360</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>89</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>MAJRI</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>260.10</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>2964</TD>
+ <TD class='aodb_table_td' align='right'>2964</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>90</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Trora</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>285.25</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1148</TD>
+ <TD class='aodb_table_td' align='right'>1148</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>91</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Bheema Kheri</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>281.10</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>1340</TD>
+ <TD class='aodb_table_td' align='right'>1340</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>92</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Barsat</TD>
+ <TD class='aodb_table_td'>SARAJPUR</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>258.25</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1365</TD>
+ <TD class='aodb_table_td' align='right'>1365</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>93</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Achral Kalan</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>279.45</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1445</TD>
+ <TD class='aodb_table_td' align='right'>1445</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>94</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>733.08</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>655</TD>
+ <TD class='aodb_table_td' align='right'>655</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>95</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>LALOCHHI</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>264.20</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>2350</TD>
+ <TD class='aodb_table_td' align='right'>2390</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>96</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>TRORA KALAN</TD>
+ <TD class='aodb_table_td'>Chaunth</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>292.05</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>725</TD>
+ <TD class='aodb_table_td' align='right'>725</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>97</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>SULTANPUR</TD>
+ <TD class='aodb_table_td'>Chaunth</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>288.15</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>725</TD>
+ <TD class='aodb_table_td' align='right'>1255</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>98</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>BHEEMA KHERI 2</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>275.40</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1400</TD>
+ <TD class='aodb_table_td' align='right'>1425</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>99</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>11 KV Substation Gajjumajra</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>Substation Transformer</TD>
+ <TD class='aodb_table_td'>Others</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>100</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>UPS Trora</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>733.47</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>632</TD>
+ <TD class='aodb_table_td' align='right'>632</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>101</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>UPS Shekhupur</TD>
+ <TD class='aodb_table_td'>SARAJPUR</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>738.72</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>317</TD>
+ <TD class='aodb_table_td' align='right'>317</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>102</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>Rarha Sahib</TD>
+ <TD class='aodb_table_td'>SARAJPUR</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>261.35</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1270</TD>
+ <TD class='aodb_table_td' align='right'>1270</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>103</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>KOOKA NEW</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>272.45</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1277</TD>
+ <TD class='aodb_table_td' align='right'>1277</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>104</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>SENSERWAL</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>272.45</TD>
+ <TD class='aodb_table_td' align='right'>19</TD>
+ <TD class='aodb_table_td' align='right'>2071</TD>
+ <TD class='aodb_table_td' align='right'>2071</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>105</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>BADSHAHPUR</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>283.10</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>1139</TD>
+ <TD class='aodb_table_td' align='right'>1139</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>106</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>BARSAT 2</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>275.55</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1777</TD>
+ <TD class='aodb_table_td' align='right'>1777</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>107</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>ACHRAL</TD>
+ <TD class='aodb_table_td'>66 KV GRID S/S GAJU MAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>273.40</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>1705</TD>
+ <TD class='aodb_table_td' align='right'>1705</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>108</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>substation fatehmajri</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>Substation Transformer</TD>
+ <TD class='aodb_table_td'>Others</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>109</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/D GAJJUMAJRA</TD>
+ <TD class='aodb_table_td'>11KV KHERI</TD>
+ <TD class='aodb_table_td'>Chaunth</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>292.05</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>725</TD>
+ <TD class='aodb_table_td' align='right'>725</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>110</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>FATHEPUR</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>142.43</TD>
+ <TD class='aodb_table_td' align='right'>33</TD>
+ <TD class='aodb_table_td' align='right'>12829</TD>
+ <TD class='aodb_table_td' align='right'>12829</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>111</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DHENTHA</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>166.10</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>3583</TD>
+ <TD class='aodb_table_td' align='right'>3583</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>112</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BADANPUR</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>239.30</TD>
+ <TD class='aodb_table_td' align='right'>19</TD>
+ <TD class='aodb_table_td' align='right'>3806</TD>
+ <TD class='aodb_table_td' align='right'>3806</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>113</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KULARAN (samana)</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>166.00</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>2439</TD>
+ <TD class='aodb_table_td' align='right'>2439</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>114</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DODRA</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>170.10</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>1130</TD>
+ <TD class='aodb_table_td' align='right'>1130</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>115</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KOTLI</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>139.45</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>4635</TD>
+ <TD class='aodb_table_td' align='right'>4635</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>116</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BALAMGARH</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>168.50</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>845</TD>
+ <TD class='aodb_table_td' align='right'>845</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>117</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS (Kularan)</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>709.83</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>2050</TD>
+ <TD class='aodb_table_td' align='right'>2050</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>118</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GANGROLI (KULARAN NEW)</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>178.50</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>1090</TD>
+ <TD class='aodb_table_td' align='right'>1090</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>119</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KAKRALA-1</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>233.45</TD>
+ <TD class='aodb_table_td' align='right'>20</TD>
+ <TD class='aodb_table_td' align='right'>7570</TD>
+ <TD class='aodb_table_td' align='right'>7570</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>120</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KAKRALA-2</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>229.05</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>4215</TD>
+ <TD class='aodb_table_td' align='right'>4215</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>121</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SHAHPUR</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>257.00</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1480</TD>
+ <TD class='aodb_table_td' align='right'>1480</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>122</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BALAMGARH (KAKRALA)</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>225.55</TD>
+ <TD class='aodb_table_td' align='right'>19</TD>
+ <TD class='aodb_table_td' align='right'>9720</TD>
+ <TD class='aodb_table_td' align='right'>9720</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>123</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS (KAKRALA)</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>712.33</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1900</TD>
+ <TD class='aodb_table_td' align='right'>1900</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>124</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DHENTHIAL</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>327.00</TD>
+ <TD class='aodb_table_td' align='right'>36</TD>
+ <TD class='aodb_table_td' align='right'>5573</TD>
+ <TD class='aodb_table_td' align='right'>5603</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>125</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>TODARPUR</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>317.00</TD>
+ <TD class='aodb_table_td' align='right'>38</TD>
+ <TD class='aodb_table_td' align='right'>6053</TD>
+ <TD class='aodb_table_td' align='right'>6093</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>126</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>FATTA KHERI</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>323.00</TD>
+ <TD class='aodb_table_td' align='right'>34</TD>
+ <TD class='aodb_table_td' align='right'>5588</TD>
+ <TD class='aodb_table_td' align='right'>5588</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>127</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS (TULEWAL)</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>721.58</TD>
+ <TD class='aodb_table_td' align='right'>18</TD>
+ <TD class='aodb_table_td' align='right'>1345</TD>
+ <TD class='aodb_table_td' align='right'>1345</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>128</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>MIAL KALAN</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>286.30</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1809</TD>
+ <TD class='aodb_table_td' align='right'>1809</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>129</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DULLAR</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>278.59</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>2638</TD>
+ <TD class='aodb_table_td' align='right'>2638</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>130</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KAMASPUR</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>282.07</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>1255</TD>
+ <TD class='aodb_table_td' align='right'>1255</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>131</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS (TODARPUR)</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>739.33</TD>
+ <TD class='aodb_table_td' align='right'>5</TD>
+ <TD class='aodb_table_td' align='right'>280</TD>
+ <TD class='aodb_table_td' align='right'>280</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>132</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DANIPUR</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>281.38</TD>
+ <TD class='aodb_table_td' align='right'>16</TD>
+ <TD class='aodb_table_td' align='right'>2441</TD>
+ <TD class='aodb_table_td' align='right'>2441</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>133</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>RETGARH</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>214.10</TD>
+ <TD class='aodb_table_td' align='right'>22</TD>
+ <TD class='aodb_table_td' align='right'>5344</TD>
+ <TD class='aodb_table_td' align='right'>5344</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>134</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Droli (samana not used)</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>238.30</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>3990</TD>
+ <TD class='aodb_table_td' align='right'>3990</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>135</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DHARAMGARH</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>164.20</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>1520</TD>
+ <TD class='aodb_table_td' align='right'>1520</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>136</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>URBAN RAJLA</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>711.37</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>1958</TD>
+ <TD class='aodb_table_td' align='right'>1958</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>137</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GM SPIN FAB</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>736.37</TD>
+ <TD class='aodb_table_td' align='right'>2</TD>
+ <TD class='aodb_table_td' align='right'>458</TD>
+ <TD class='aodb_table_td' align='right'>458</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>138</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>RAJGARH</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>319.56</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>4788</TD>
+ <TD class='aodb_table_td' align='right'>4788</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>139</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Saundewal</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>332.31</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1437</TD>
+ <TD class='aodb_table_td' align='right'>1437</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>140</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Prem singh wala</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>278.53</TD>
+ <TD class='aodb_table_td' align='right'>19</TD>
+ <TD class='aodb_table_td' align='right'>8186</TD>
+ <TD class='aodb_table_td' align='right'>8186</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>141</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Kakrala 3</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>234.50</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>3785</TD>
+ <TD class='aodb_table_td' align='right'>3785</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>142</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>City S/D namadan</TD>
+ <TD class='aodb_table_td'>66 KV Gajjewas</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>736.83</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>430</TD>
+ <TD class='aodb_table_td' align='right'>430</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0.00</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>143</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>cityS/D talwandi dheriyan wali</TD>
+ <TD class='aodb_table_td'>66 KV Bhattiwal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>304.50</TD>
+ <TD class='aodb_table_td' align='right'>9</TD>
+ <TD class='aodb_table_td' align='right'>1607</TD>
+ <TD class='aodb_table_td' align='right'>1607</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>144</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>GHANGROLI</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>165.50</TD>
+ <TD class='aodb_table_td' align='right'>8</TD>
+ <TD class='aodb_table_td' align='right'>1090</TD>
+ <TD class='aodb_table_td' align='right'>1090</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>145</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>JANDSAR</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>170.50</TD>
+ <TD class='aodb_table_td' align='right'>10</TD>
+ <TD class='aodb_table_td' align='right'>2255</TD>
+ <TD class='aodb_table_td' align='right'>2255</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>146</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS jora majra</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>732.45</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>693</TD>
+ <TD class='aodb_table_td' align='right'>693</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>147</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BRASS MAIN</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>238.35</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>2570</TD>
+ <TD class='aodb_table_td' align='right'>2570</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>148</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SHAHPUR(SHADIRAM)</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>229.50</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>4300</TD>
+ <TD class='aodb_table_td' align='right'>4300</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>149</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>City S/D JS fabric</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0.00</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>150</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>BALAMGARH (AJAIB SINGH WALA)</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>231.30</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>2055</TD>
+ <TD class='aodb_table_td' align='right'>2055</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>151</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SEHAJPURA bhamana</TD>
+ <TD class='aodb_table_td'>BAHMNA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>191.25</TD>
+ <TD class='aodb_table_td' align='right'>18</TD>
+ <TD class='aodb_table_td' align='right'>1275</TD>
+ <TD class='aodb_table_td' align='right'>6230</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>152</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DROLI samana</TD>
+ <TD class='aodb_table_td'>Samana</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>235.00</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>1629</TD>
+ <TD class='aodb_table_td' align='right'>1629</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>153</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DROLI (tulewal)</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>295.00</TD>
+ <TD class='aodb_table_td' align='right'>40</TD>
+ <TD class='aodb_table_td' align='right'>7108</TD>
+ <TD class='aodb_table_td' align='right'>7208</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>154</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>sohnedwal 2</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>332.31</TD>
+ <TD class='aodb_table_td' align='right'>12</TD>
+ <TD class='aodb_table_td' align='right'>1450</TD>
+ <TD class='aodb_table_td' align='right'>1450</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>155</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>URBAN CAT 1</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>730.42</TD>
+ <TD class='aodb_table_td' align='right'>11</TD>
+ <TD class='aodb_table_td' align='right'>815</TD>
+ <TD class='aodb_table_td' align='right'>815</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>156</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>KHANPUR</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>270.40</TD>
+ <TD class='aodb_table_td' align='right'>18</TD>
+ <TD class='aodb_table_td' align='right'>1255</TD>
+ <TD class='aodb_table_td' align='right'>2105</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>157</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>DHAINTHAL</TD>
+ <TD class='aodb_table_td'>Chaunth</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>738.58</TD>
+ <TD class='aodb_table_td' align='right'>6</TD>
+ <TD class='aodb_table_td' align='right'>325</TD>
+ <TD class='aodb_table_td' align='right'>325</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>158</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>grid substation</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>159</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>substation</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>160</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Paras cottspin</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>161</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Moti farm</TD>
+ <TD class='aodb_table_td'>Fatehmajri</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>274.40</TD>
+ <TD class='aodb_table_td' align='right'>14</TD>
+ <TD class='aodb_table_td' align='right'>1493</TD>
+ <TD class='aodb_table_td' align='right'>1685</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>162</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Mialan</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>330.00</TD>
+ <TD class='aodb_table_td' align='right'>32</TD>
+ <TD class='aodb_table_td' align='right'>5263</TD>
+ <TD class='aodb_table_td' align='right'>5443</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>163</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Chupki</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>265.00</TD>
+ <TD class='aodb_table_td' align='right'>43</TD>
+ <TD class='aodb_table_td' align='right'>9428</TD>
+ <TD class='aodb_table_td' align='right'>9893</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>164</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Nassupur</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>292.00</TD>
+ <TD class='aodb_table_td' align='right'>39</TD>
+ <TD class='aodb_table_td' align='right'>7538</TD>
+ <TD class='aodb_table_td' align='right'>7798</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>165</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Tarkhanmajra</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>308.00</TD>
+ <TD class='aodb_table_td' align='right'>24</TD>
+ <TD class='aodb_table_td' align='right'>5248</TD>
+ <TD class='aodb_table_td' align='right'>5468</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>166</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Fatehpur</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>288.09</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1162</TD>
+ <TD class='aodb_table_td' align='right'>1162</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>167</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Fatehpur</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>293.22</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1525</TD>
+ <TD class='aodb_table_td' align='right'>1525</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>168</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV MAVI KALAN</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>319.46</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>2390</TD>
+ <TD class='aodb_table_td' align='right'>2390</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>169</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV SEHAJPURA</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>331.41</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1678</TD>
+ <TD class='aodb_table_td' align='right'>1678</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>170</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV RATANHERI</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>320.26</TD>
+ <TD class='aodb_table_td' align='right'>17</TD>
+ <TD class='aodb_table_td' align='right'>2426</TD>
+ <TD class='aodb_table_td' align='right'>2426</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>171</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Catagory 1 city Kularan</TD>
+ <TD class='aodb_table_td'>Kularan</TD>
+ <TD class='aodb_table_td'>Category 1</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>736.08</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>475</TD>
+ <TD class='aodb_table_td' align='right'>475</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>172</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV BLUE ROSE</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>737.00</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>420</TD>
+ <TD class='aodb_table_td' align='right'>420</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>173</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 kV AMG SPINTEX CHUPKI</TD>
+ <TD class='aodb_table_td'>Tulewal</TD>
+ <TD class='aodb_table_td'>Category 4</TD>
+ <TD class='aodb_table_td'>Industrial</TD>
+ <TD class='aodb_table_td' align='right'>744.00</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>174</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Peer Khana AP</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>239.25</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>2240</TD>
+ <TD class='aodb_table_td' align='right'>2240</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>175</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>Prem Singh Wala AP</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>259.05</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1170</TD>
+ <TD class='aodb_table_td' align='right'>1170</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>176</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS Shahpur</TD>
+ <TD class='aodb_table_td'>Kakrala</TD>
+ <TD class='aodb_table_td'>AP 3Phase 3Wire</TD>
+ <TD class='aodb_table_td'>Agriculture</TD>
+ <TD class='aodb_table_td' align='right'>716.47</TD>
+ <TD class='aodb_table_td' align='right'>15</TD>
+ <TD class='aodb_table_td' align='right'>1693</TD>
+ <TD class='aodb_table_td' align='right'>1693</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>177</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>UPS Mavi kalan</TD>
+ <TD class='aodb_table_td'>JOREMAJRA</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>716.60</TD>
+ <TD class='aodb_table_td' align='right'>13</TD>
+ <TD class='aodb_table_td' align='right'>1644</TD>
+ <TD class='aodb_table_td' align='right'>1644</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_evenrow'>
+<TD class='aodb_table_td'>178</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>SSS GREEN ENERGY</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 2</TD>
+ <TD class='aodb_table_td'>Urban</TD>
+ <TD class='aodb_table_td' align='right'>737.57</TD>
+ <TD class='aodb_table_td' align='right'>1</TD>
+ <TD class='aodb_table_td' align='right'>386</TD>
+ <TD class='aodb_table_td' align='right'>386</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+<TR valign='top' class='aodb_oddrow'>
+<TD class='aodb_table_td'>179</TD> <TD class='aodb_table_td'>South</TD>
+ <TD class='aodb_table_td'>PATIALA</TD>
+ <TD class='aodb_table_td'>DS DIVN. SAMANA</TD>
+ <TD class='aodb_table_td'>DS S/U S/D SAMANA</TD>
+ <TD class='aodb_table_td'>11 KV JAMALPUR</TD>
+ <TD class='aodb_table_td'>220 KV Todarpur Rajla</TD>
+ <TD class='aodb_table_td'>Category 5-UPS</TD>
+ <TD class='aodb_table_td'>Rural</TD>
+ <TD class='aodb_table_td' align='right'>732.57</TD>
+ <TD class='aodb_table_td' align='right'>7</TD>
+ <TD class='aodb_table_td' align='right'>686</TD>
+ <TD class='aodb_table_td' align='right'>686</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td' align='right'>0</TD>
+ <TD class='aodb_table_td'>0</TD>
+</TR>
+
+</tbody></TABLE>
+
+</td></tr></table>
+        </div>
+      </div>
+      </div>
+  <script>
+      </script>
+  
+    </div>
+    </fieldset>
+  </div>
+</td></tr>
+</table>
+<script language="javascript">
+//Refresh timeout, so user is warned before being loggedout
+parent.leftFrame.refreshSession();
+</script>
+<!-- Next Page Loading Dialog -->
+<div id='waitLoading' style="position: fixed; left: 50%; top: 50%; display: none;">
+  <img src="templates/themes/wxp/images/loading.gif" />
+</div>
+ 
+<script>
+/* Disabled: 1 Jul 2015 It is redirecting our users to adware sites
+   Enabled again: 25 Aug 15
+ */
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-46295393-1', 'pspcl.in');
+  ga('send', 'pageview');
+</script>
+
+</body>
+<a hidden href="/KTRkXBS00VELVfXMqN4_HBTk7ZNI9j9XECYb4V35VBI=.html">KTRkXBS00VELVfXMqN4_HBTk7ZNI9j9XECYb4V35VBI=.html</a></html>
+
+<script type="text/javascript">
+$(function() {
+  $( "#slider" ).slider({
+  
+    value:0,
+    min: 0, 
+    max: 0,
+    step: 1,
+    animate: true,
+  
+    slide: function(event, ui) {
+          //sliderCharacter = ui.value; //String.fromCharCode(ui.value * -1);
+		  //if(ui.value == 0)
+		  //  sliderCharacter = '>';
+	    
+		  //else if(ui.value == 0)
+ 	    
+		  //  sliderCharacter = '<';
+		  //else
+		  //  sliderCharacter = '<>';
+          //$(".ui-slider-handle,a").css("text-decoration", "none").css("text-align", "center").text(sliderCharacter);
+          
+          if(ui.value == 3)
+            $("#cat_expandable").html("<table width='80%' heigth='50%'><tr><th><center>Loading...<br /><img src='templates/themes/wxp//skins/waitb.gif' /><br />"+'While you are waiting...<br /><img style="visibility:hidden;width:0px;height:0px;" border=0 width=0 height=0 src="http://c.gigcount.com/wildfire/IMP/CXNID=2000002.0NXC/bT*xJmx*PTEzMTA2NjkyNzE1NTEmcHQ9MTMxMDY2OTI4Nzk3OSZwPTE2MTQ*OTImZD1EaWxiZXJ*JTIwNDAweDMwMCZnPTImbz1l/YmM3OGMwMDk3MGU*ODVjYmM5MDgxOWViNTBhYzNkMSZvZj*w.gif" /><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,0,0" width="400" height="300" id="widget_103193083810"><param name="movie" value="http://widget.dilbert.com/swf/v2/dilbert_widget_400x300.swf" /><param name="quality" value="high" /><param name="bgcolor" value="#ffffff" /><param name="flashVars" value="hpsfo=1&crtr=1&previewImg=http://picayune.uclick.com/images/dilbert/dilbert_400x300.jpg&gig_lt=1310669271551&gig_pt=1310669287979&gig_g=2" /><embed src="http://widget.dilbert.com/swf/v2/dilbert_widget_400x300.swf" quality="high" bgcolor="#ffffff" width="400" height="300" flashVars="hpsfo=1&crtr=1&previewImg=http://picayune.uclick.com/images/dilbert/dilbert_400x300.jpg&gig_lt=1310669271551&gig_pt=1310669287979&gig_g=2" align="" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer"></embed></object>'+"</center></th></tr></table>");            
+          else
+	          $("#cat_expandable").html("<table width='80%' heigth='20%'><tr><th><center>Loading...<br /><img src='templates/themes/wxp//skins/waitb.gif' /><br />Note: Extra Data Takes Extra Time to Fetch</center></th></tr></table>");
+          $("#cat_expandable").load('?to=ReportRevenue.all&ajax=1&month=&tr=1&detaillevel='+ parseInt(ui.value));
+          
+    }
+  });
+  //$(".ui-slider-handle,a").css("text-decoration", "none").css("text-align", "center").text('>');
+});
+
+</script>
+

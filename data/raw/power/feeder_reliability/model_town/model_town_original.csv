@@ -1,0 +1,61 @@
+sr_no,zone,circle,division,s_d,name_of_feeder,feeding_s_s,feeder_category,urban_rural_ap,supply_hours,total_no_of_interruptions_3_min_on_the_feeders_for_the_month_incl_interruption_powercut_breakdown_storm_outages_66kv_or_above_outages,actual_duration_of_interruptions_in_mins_affecting_supply_to_consumer_for_the_month_incl_interruption_powercut_breakdown_storm_outages_66kv_or_above_outages,total_duration_of_interruptions_in_mins_on_the_feeders_for_the_month_incl_interruption_powercut_breakdown_storm_outages_66kv_or_above_outages,total_no_of_consumers_on_the_feeders_nt,total_connected_load_kw_on_the_feeders,total_affected_load_kw_of_the_feeder_during_the_month_li
+1,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Jail Road,220 KV Ablowal,Category 1,Urban,743.42,1.0,35.0,35.0,0.0,0.0,0.0
+2,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Partap Nagar,Shakti Vihar,Category 1,Urban,740.03,5.0,238.0,238.0,0.0,0.0,0.0
+3,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Sant Nagar,Shakti Vihar,Category 1,Urban,742.7,2.0,78.0,78.0,0.0,0.0,0.0
+4,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Bachittar Nagar,Shakti Vihar,Category 1,Urban,743.92,1.0,5.0,5.0,0.0,0.0,0.0
+5,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Model Town 220kv,Shakti Vihar,Category 1,Urban,741.85,3.0,159.0,159.0,0.0,0.0,0.0
+6,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Badungar,Shakti Vihar,Category 1,Urban,741.97,2.0,122.0,122.0,0.0,0.0,0.0
+7,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,PC-I,Shakti Vihar,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+8,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Shakti Vihar,Shakti Vihar,Category 1,Urban,743.12,2.0,53.0,53.0,0.0,0.0,0.0
+9,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Majhithia Enclave,Shakti Vihar,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+10,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,District Admn. Complex,220 KV Ablowal,Category 1,Urban,743.15,1.0,51.0,51.0,0.0,0.0,0.0
+11,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,SLDC Building,220 KV Ablowal,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+12,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,BHARAT NAGAR,Shakti Vihar,Category 1,Urban,742.5,4.0,90.0,90.0,0.0,0.0,0.0
+13,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Raja enclave,Shakti Vihar,Category 1,Urban,742.0,5.0,120.0,120.0,0.0,0.0,0.0
+14,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Prem Nagar Feeder,66 KV Thapar University,Category 1,Urban,743.03,2.0,58.0,58.0,0.0,0.0,0.0
+15,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Ablowal Feeder,66 KV Thapar University,Category 1,Urban,740.02,4.0,239.0,239.0,0.0,0.0,0.0
+16,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,OPH,66 KV Thapar University,Category 1,Urban,740.9,3.0,186.0,186.0,0.0,0.0,0.0
+17,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Sarabha Nagar feeder,220 KV Ablowal,Category 1,Urban,741.42,6.0,155.0,155.0,0.0,0.0,0.0
+18,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Thapar Grid S/S transformer,66 KV Thapar University,Substation Transformer,Others,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+19,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,PC-1 CABLE,Shakti Vihar,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+20,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Shakti Vihar Station Transform,Shakti Vihar,Substation Transformer,Others,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+21,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,66 KV Thapar University,66 KV Thapar University,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+22,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,11 KV Yadvindra Enclave,66 KV Thapar University,Category 1,Urban,742.22,2.0,107.0,107.0,0.0,0.0,0.0
+23,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,TU1,66 KV Thapar University,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+24,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,Puda enclave,66KV Patiala,Category 1,Urban,707.78,5.0,2173.0,2173.0,0.0,0.0,0.0
+25,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,11 kV Lehal Mandal,66 KV Thapar University,Category 1,Urban,743.17,1.0,50.0,50.0,0.0,0.0,0.0
+26,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,11 KV BABU SINGH colony,66 KV Thapar University,Category 1,Urban,743.17,1.0,50.0,50.0,0.0,0.0,0.0
+27,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,11 kV DHAMO MAJRA,Shakti Vihar,Category 1,Urban,743.93,1.0,4.0,4.0,0.0,0.0,0.0
+28,South,PATIALA,"DS Divn. Model Town, Patiala",DS CIVIL LINE TECH S/D PTA,11 KV PUNJABI BAGH,Shakti Vihar,Category 1,Urban,741.43,4.0,154.0,154.0,0.0,0.0,0.0
+29,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Anardana,66KV Patiala,Category 1,Urban,739.88,8.0,247.0,247.0,0.0,0.0,0.0
+30,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Jain Ice,NIS Patiala,Category 1,Urban,741.75,1.0,135.0,135.0,0.0,0.0,0.0
+31,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Bahera Road,NIS Patiala,Category 1,Urban,743.72,1.0,17.0,17.0,0.0,0.0,0.0
+32,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,City Feeder,66KV Patiala,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+33,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Ram Ashram,NIS Patiala,Category 1,Urban,741.77,6.0,134.0,134.0,0.0,0.0,0.0
+34,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Mohindra College,NIS Patiala,Category 1,Urban,733.58,8.0,625.0,625.0,0.0,0.0,0.0
+35,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Officer Colony,NIS Patiala,Category 1,Urban,742.4,1.0,96.0,96.0,0.0,0.0,0.0
+36,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,SULAR,NIS Patiala,Category 1,Urban,742.37,4.0,98.0,98.0,0.0,0.0,0.0
+37,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Palace Feeder,NIS Patiala,Category 1,Urban,742.45,3.0,93.0,93.0,0.0,0.0,0.0
+38,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,NIS Complex,NIS Patiala,Category 1,Urban,742.3,2.0,102.0,102.0,0.0,0.0,0.0
+39,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Old MES,Shakti Vihar,Category 1,Urban,739.15,6.0,291.0,291.0,0.0,0.0,0.0
+40,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,66 KV MES INDEPENDENT,220 KV Ablowal,Category 4,Industrial,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+41,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,jiwan complex,NIS Patiala,Category 1,Urban,742.15,4.0,111.0,111.0,0.0,0.0,0.0
+42,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Ghalaudi Gate,NIS Patiala,Category 1,Urban,736.95,9.0,423.0,423.0,0.0,0.0,0.0
+43,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,11 KV Air force,Shakti Vihar,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+44,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,New Moti Bagh,NIS Patiala,Category 1,Urban,740.55,4.0,207.0,207.0,0.0,0.0,0.0
+45,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Tej Bagh Colony,66 KV Sanouri Adda,Category 1,Urban,739.5,9.0,270.0,270.0,0.0,0.0,0.0
+46,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Quila Chowk,66 KV Sanouri Adda,Category 1,Urban,743.3,5.0,42.0,42.0,0.0,0.0,0.0
+47,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Mai Ji Di Saran,66 KV Sanouri Adda,Category 1,Urban,742.7,3.0,78.0,78.0,0.0,0.0,0.0
+48,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Shahi Samadhan,66 KV Sanouri Adda,Category 1,Urban,734.88,12.0,547.0,547.0,0.0,0.0,0.0
+49,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Samania Gate,66 KV Sanouri Adda,Category 1,Urban,740.83,3.0,190.0,190.0,0.0,0.0,0.0
+50,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,New Lal Bagh,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,742.27,3.0,104.0,104.0,0.0,0.0,0.0
+51,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Jagdish Ashram,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,743.53,2.0,28.0,28.0,0.0,0.0,0.0
+52,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Dental College,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,741.7,5.0,138.0,138.0,0.0,0.0,0.0
+53,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,11kV Grid transformer Rajindra,"66 KV Rajindra Hospital, Patiala",Substation Transformer,Others,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+54,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,66 KV RAJINDRA HOSPITAL,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+55,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Substation T/F Sanouri Adda,66 KV Sanouri Adda,Substation Transformer,Others,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+56,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,DARSHANI GATE,66 KV Sanouri Adda,Category 1,Urban,740.9,8.0,186.0,186.0,0.0,0.0,0.0
+57,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Rajindra Hospital Backup,Shakti Vihar,Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+58,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,11KV Sanauri Adda,66 KV Sanouri Adda,Category 1,Urban,743.07,2.0,56.0,56.0,0.0,0.0,0.0
+59,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,11KV Chandni Chownk,"66 KV Rajindra Hospital, Patiala",Category 1,Urban,744.0,0.0,0.0,0.0,0.0,0.0,0.0
+60,South,PATIALA,"DS Divn. Model Town, Patiala",DS EAST TECH S/D PTA,Polo Ground,NIS Patiala,Category 1,Urban,737.78,9.0,373.0,373.0,0.0,0.0,0.0

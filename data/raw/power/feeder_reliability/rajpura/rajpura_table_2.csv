@@ -1,0 +1,6 @@
+0,1
+For Month,"$(document).ready(function(){$('#tomonth').datepicker({changeMonth: true, changeYear: true,minDate: '-10Y',maxDate: '0D',dateFormat: 'yy-mm'})});"
+Zone,All  Border Central East North South West
+Circle,All  BARNALA PATIALA SANGRUR
+Division,"All  DS Divn. Model Town, Patiala DS DIVN. NABHA DS DIVN. RAJPURA DS DIVN. SAMANA DS EAST DIVN PATIALA DS S/U DIVN PATIALA DS WEST DIVN PATIALA"
+Sub Division,All  DS CITY S/D RAJPURA DS COMMERCIAL S/D RAJPURA DS S/D GAJJUKHERA DS S/D SARAI BANJARA DS S/U S/D RAJPURA
